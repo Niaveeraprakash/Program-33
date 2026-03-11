@@ -1,0 +1,6 @@
+from collections import Counter
+
+class Solution:
+    def checkEqual(self, a, b):
+        # Compare counts of elements in both arrays
+        return Counter(a) == Counter(b)
